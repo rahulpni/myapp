@@ -1,0 +1,6 @@
+{
+  "name": "Address Ledger",
+  "description": "An elegant database application to record, search, and manage user details and addresses locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
